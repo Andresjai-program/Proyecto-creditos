@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Créditos - Análisis Educativo con IA</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <span>Simulador de Créditos</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#simulador">Simulador</a></li>
+                <li><a href="#analisis">Análisis</a></li>
+                <li><a href="#modelo">Modelo IA</a></li>
+                <li><a href="#prediccion">Predicción</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Simulador Educativo</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Análisis Inteligente</span><br>
+                    de Créditos con IA
+                </h1>
+                <p class="hero-subtitle">
+                    Sistema educativo de machine learning para comprender la evaluación de riesgo crediticio.
+                    <strong>Este es un simulador académico con datos ficticios.</strong>
+                </p>
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Simulador Educativo</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Análisis de Datos</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-robot"></i>
+                        <span>Machine Learning</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('simulador')">
+                        <i class="fas fa-play"></i>
+                        Comenzar Simulación
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('analisis')">
+                        <i class="fas fa-chart-bar"></i>
+                        Ver Análisis
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="card-stats">
+                        <div class="stat">
+                            <span class="stat-number">95.2%</span>
+                            <span class="stat-label">Precisión</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">0.98</span>
+                            <span class="stat-label">ROC-AUC</span>
+                        </div>
+                    </div>
+                    <div class="card-badge">
+                        <i class="fas fa-info-circle"></i>
+                        Simulación
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+    </section>
+
+    <!-- Información Extra -->
+    <div class="info-extra">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>¿Qué es un crédito?</h3>
+                    <p>Un crédito es un préstamo de dinero otorgado por una entidad financiera a cambio de devolverlo en cuotas con intereses. Permite acceder a bienes o servicios sin tener el dinero en el momento.</p>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>¿Cómo obtener un crédito?</h3>
+                    <p>Normalmente se requieren: ser mayor de edad, tener ingresos comprobables, historial crediticio positivo y no tener deudas en mora. Cada banco puede pedir documentos adicionales.</p>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>¿Qué evalúa este simulador?</h3>
+                    <p>Este sistema académico usa datos ficticios para mostrar cómo influyen factores como edad, ingresos, estabilidad laboral e historial crediticio en la aprobación de un crédito.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simulador Section -->
+    <section id="simulador" class="simulador">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i class="fas fa-graduation-cap"></i>
+                    Simulador Educativo
+                </div>
+                <h2 class="section-title">¿Qué es este Sistema?</h2>
+                <p class="section-subtitle">Una herramienta educativa para comprender el análisis de riesgo crediticio</p>
+            </div>
+            
+            <div class="simulador-grid">
+                <div class="simulador-card primary">
+                    <div class="card-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Propósito Educativo</h3>
+                    <p>Este sistema es un simulador académico diseñado para estudiantes, profesionales y entusiastas que desean comprender cómo funcionan los algoritmos de machine learning en la evaluación de créditos.</p>
+                </div>
+                
+                <div class="simulador-card secondary">
+                    <div class="card-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Datos Ficticios</h3>
+                    <p>Todos los datos utilizados son simulados y no representan información real de clientes. El objetivo es demostrar conceptos técnicos sin comprometer la privacidad.</p>
+                </div>
+                
+                <div class="simulador-card accent">
+                    <div class="card-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Limitaciones</h3>
+                    <p>Los resultados son simulaciones educativas y no deben utilizarse para decisiones financieras reales. Siempre consulta con profesionales calificados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Análisis Section -->
+    <section id="analisis" class="analisis">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Análisis de Datos</h2>
+                <p class="section-subtitle">Exploración profunda del dataset de préstamos simulados</p>
+            </div>
+            
+            <div class="analisis-grid">
+                <div class="analisis-card">
+                    <div class="card-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Dataset Overview</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="metric">
+                            <span class="metric-value" id="total-records">0</span>
+                            <span class="metric-label">Registros Totales</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value" id="total-features">0</span>
+                            <span class="metric-label">Características</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value" id="approval-rate">0%</span>
+                            <span class="metric-label">Tasa de Aprobación</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analisis-card">
+                    <div class="card-header">
+                        <i class="fas fa-chart-pie"></i>
+                        <h3>Distribución de Créditos</h3>
+                    </div>
+                    <div class="card-content">
+                        <canvas id="distributionChart" width="300" height="200"></canvas>
+                    </div>
+                </div>
+
+                <div class="analisis-card">
+                    <div class="card-header">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Métricas del Modelo</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="metric">
+                            <span class="metric-value">95.2%</span>
+                            <span class="metric-label">Accuracy</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">0.98</span>
+                            <span class="metric-label">ROC-AUC</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">94.8%</span>
+                            <span class="metric-label">Precision</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Explicación de Métricas -->
+            <div class="metricas-explicacion">
+                <h3 class="explicacion-title">
+                    <i class="fas fa-question-circle"></i>
+                    ¿Qué significan estas métricas?
+                </h3>
+                <div class="explicacion-grid">
+                    <div class="explicacion-card">
+                        <div class="explicacion-header">
+                            <i class="fas fa-bullseye"></i>
+                            <h4>Accuracy (Precisión)</h4>
+                        </div>
+                        <p>Es el porcentaje de predicciones correctas del modelo. Un 95.2% significa que de cada 100 casos, el modelo acierta en 95. Es como la "puntuación general" del modelo.</p>
+                        <div class="ejemplo">
+                            <strong>Ejemplo:</strong> Si hay 100 solicitudes de crédito, el modelo predice correctamente 95.
+                        </div>
+                    </div>
+                    
+                    <div class="explicacion-card">
+                        <div class="explicacion-header">
+                            <i class="fas fa-chart-area"></i>
+                            <h4>ROC-AUC</h4>
+                        </div>
+                        <p>Mide qué tan bien el modelo puede distinguir entre clases (aprobado/rechazado). Un valor de 0.98 es excelente. Cuanto más cercano a 1.0, mejor es la capacidad de discriminación.</p>
+                        <div class="ejemplo">
+                            <strong>Ejemplo:</strong> 0.98 significa que el modelo es muy bueno separando buenos pagadores de malos pagadores.
+                        </div>
+                    </div>
+                    
+                    <div class="explicacion-card">
+                        <div class="explicacion-header">
+                            <i class="fas fa-filter"></i>
+                            <h4>Precision</h4>
+                        </div>
+                        <p>De todos los créditos que el modelo predijo como "aprobados", cuántos realmente deberían haberse aprobado. Un 94.8% significa que cuando el modelo dice "sí", casi siempre tiene razón.</p>
+                        <div class="ejemplo">
+                            <strong>Ejemplo:</strong> Si el modelo aprueba 100 créditos, 95 realmente merecían ser aprobados.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modelo IA Section -->
+    <section id="modelo" class="modelo">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Modelo de Inteligencia Artificial</h2>
+                <p class="section-subtitle">Regresión Logística Avanzada para Evaluación de Riesgo</p>
+            </div>
+            
+            <div class="modelo-content">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Arquitectura del Modelo</h3>
+                    <ul>
+                        <li>Regresión Logística con regularización L2</li>
+                        <li>Preprocesamiento con StandardScaler</li>
+                        <li>División 80/20 para entrenamiento/validación</li>
+                        <li>Optimización con 1000 iteraciones máximas</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-chart-area"></i>
+                    </div>
+                    <h3>Matriz de Confusión</h3>
+                    <div class="confusion-matrix">
+                        <div class="matrix-cell true-negative">
+                            <span class="cell-value">TN: 0</span>
+                            <span class="cell-label">Verdaderos Negativos</span>
+                        </div>
+                        <div class="matrix-cell false-positive">
+                            <span class="cell-value">FP: 0</span>
+                            <span class="cell-label">Falsos Positivos</span>
+                        </div>
+                        <div class="matrix-cell false-negative">
+                            <span class="cell-value">FN: 0</span>
+                            <span class="cell-label">Falsos Negativos</span>
+                        </div>
+                        <div class="matrix-cell true-positive">
+                            <span class="cell-value">TP: 0</span>
+                            <span class="cell-label">Verdaderos Positivos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Explicación del Modelo -->
+            <div class="modelo-explicacion">
+                <h3 class="explicacion-title">
+                    <i class="fas fa-brain"></i>
+                    ¿Cómo funciona la Regresión Logística?
+                </h3>
+                <div class="explicacion-content">
+                    <div class="explicacion-text">
+                        <p>La regresión logística es un algoritmo de machine learning que analiza múltiples variables para predecir si un crédito debe ser aprobado o rechazado. Funciona como un "sistema de puntuación inteligente".</p>
+                        
+                        <h4>Variables que analiza el modelo:</h4>
+                        <div class="variables-grid">
+                            <div class="variable-item">
+                                <i class="fas fa-user"></i>
+                                <div>
+                                    <strong>Edad:</strong> Personas entre 18-65 años
+                                </div>
+                            </div>
+                            <div class="variable-item">
+                                <i class="fas fa-dollar-sign"></i>
+                                <div>
+                                    <strong>Ingresos:</strong> Salario mensual estable
+                                </div>
+                            </div>
+                            <div class="variable-item">
+                                <i class="fas fa-credit-card"></i>
+                                <div>
+                                    <strong>Historial Crediticio:</strong> Puntuación FICO (300-850)
+                                </div>
+                            </div>
+                            <div class="variable-item">
+                                <i class="fas fa-chart-line"></i>
+                                <div>
+                                    <strong>Deudas:</strong> Ratio de deuda vs ingresos
+                                </div>
+                            </div>
+                            <div class="variable-item">
+                                <i class="fas fa-briefcase"></i>
+                                <div>
+                                    <strong>Empleo:</strong> Estabilidad laboral
+                                </div>
+                            </div>
+                            <div class="variable-item">
+                                <i class="fas fa-home"></i>
+                                <div>
+                                    <strong>Vivienda:</strong> Tipo de residencia
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <p><strong>El modelo asigna pesos a cada variable y calcula una probabilidad de aprobación. Si la probabilidad es mayor al 50%, se aprueba el crédito.</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Predicción Section -->
+    <section id="prediccion" class="prediccion">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Predicción en Tiempo Real</h2>
+                <p class="section-subtitle">Simula una evaluación de crédito con nuestro modelo IA</p>
+            </div>
+            
+            <!-- Panel de Simulador -->
+            <div class="simulador-panel">
+                <div class="panel-header">
+                    <i class="fas fa-info-circle"></i>
+                    <h3>Panel Informativo del Simulador</h3>
+                </div>
+                <div class="panel-content">
+                    <div class="panel-section">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Importante</h4>
+                        <p>Este es un <strong>simulador educativo</strong> que utiliza datos ficticios. Los resultados no representan una evaluación real de crédito y no deben utilizarse para decisiones financieras.</p>
+                    </div>
+                    
+                    <div class="panel-section">
+                        <h4><i class="fas fa-list-check"></i> Requisitos Comunes de Entidades Financieras</h4>
+                        <div class="requisitos-grid">
+                            <div class="requisito">
+                                <i class="fas fa-birthday-cake"></i>
+                                <span>Edad mínima: 18 años</span>
+                            </div>
+                            <div class="requisito">
+                                <i class="fas fa-dollar-sign"></i>
+                                <span>Ingresos estables y comprobables</span>
+                            </div>
+                            <div class="requisito">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Buen historial crediticio (650+ FICO)</span>
+                            </div>
+                            <div class="requisito">
+                                <i class="fas fa-times-circle"></i>
+                                <span>Sin deudas morosas o en cobranza</span>
+                            </div>
+                            <div class="requisito">
+                                <i class="fas fa-briefcase"></i>
+                                <span>Empleo estable (mínimo 6 meses)</span>
+                            </div>
+                            <div class="requisito">
+                                <i class="fas fa-home"></i>
+                                <span>Residencia estable</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="panel-section warning">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Advertencia</h4>
+                        <p><strong>El resultado de esta simulación no reemplaza la evaluación oficial de un banco o entidad financiera.</strong> Para solicitudes reales de crédito, siempre consulta con instituciones autorizadas.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="prediccion-content">
+                <div class="form-container">
+                    <!-- ⚠️ Disclaimer antes del formulario -->
+                    <div class="alert-simulation">
+                        <i class="fas fa-info-circle"></i>
+                        <p><strong>Atención:</strong> Esta es una simulación académica. Los resultados no corresponden a un proceso oficial de aprobación de crédito.</p>
+                    </div>
+
+                    <form id="predictionForm" class="prediction-form">
+                        <div class="form-header">
+                            <h3><i class="fas fa-edit"></i> Formulario de Simulación</h3>
+                            <p>Ingresa los datos para simular una evaluación de crédito</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="income">
+                                <i class="fas fa-dollar-sign"></i>
+                                Ingresos Mensuales ($)
+                            </label>
+                            <input type="number" id="income" name="income" placeholder="5000" required>
+                            <small>Ingresa tu salario mensual neto</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="credit_score">
+                                <i class="fas fa-credit-card"></i>
+                                Puntuación de Crédito (FICO)
+                            </label>
+                            <input type="number" id="credit_score" name="credit_score" min="300" max="850" placeholder="750" required>
+                            <small>Rango: 300-850 (excelente: 750+)</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loan_amount">
+                                <i class="fas fa-hand-holding-usd"></i>
+                                Monto del Préstamo ($)
+                            </label>
+                            <input type="number" id="loan_amount" name="loan_amount" placeholder="25000" required>
+                            <small>Monto que deseas solicitar</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="employment_length">
+                                <i class="fas fa-briefcase"></i>
+                                Años de Empleo
+                            </label>
+                            <input type="number" id="employment_length" name="employment_length" step="0.1" placeholder="5" required>
+                            <small>Tiempo en tu empleo actual</small>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-magic"></i>
+                            Simular Evaluación de Crédito
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="result-container" id="resultContainer" style="display: none;">
+                    <div class="result-card">
+                        <div class="result-header">
+                            <i class="fas fa-check-circle result-icon approved" id="resultIcon"></i>
+                            <h3 id="resultTitle">Resultado de la Simulación</h3>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-status" id="resultStatus">Analizando...</div>
+                            <div class="result-confidence">
+                                <span>Confianza del modelo: </span>
+                                <span class="confidence-value" id="confidenceValue">0%</span>
+                            </div>
+                        </div>
+                        <div class="result-details" id="resultDetails">
+                            <!-- Detalles adicionales se mostrarán aquí -->
+                        </div>
+                        <div class="result-disclaimer">
+                            <i class="fas fa-info-circle"></i>
+                            <p>Este resultado es una simulación educativa y no representa una evaluación real de crédito.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Simulador de Créditos</h3>
+                    <p>Sistema educativo de análisis crediticio con IA</p>
+                    <div class="footer-badges">
+                        <span class="badge">Simulador</span>
+                        <span class="badge">Educativo</span>
+                        <span class="badge">Académico</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#simulador">Simulador</a></li>
+                        <li><a href="#analisis">Análisis</a></li>
+                        <li><a href="#modelo">Modelo</a></li>
+                        <li><a href="#prediccion">Predicción</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>info@simulador-creditos.com</p>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="disclaimer">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <p><strong>Este sistema es un simulador académico y no representa un proceso oficial de aprobación de créditos.</strong></p>
+                </div>
+                <p>&copy; 2024 Simulador de Créditos. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

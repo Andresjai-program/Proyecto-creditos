@@ -1,0 +1,42 @@
+{
+  "name": "creditai-analytics",
+  "version": "1.0.0",
+  "description": "Presentación web moderna para análisis de créditos con IA y Machine Learning",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000",
+    "build": "echo 'No build step required for static HTML/CSS/JS'",
+    "deploy": "echo 'Deploy to your preferred hosting service'"
+  },
+  "keywords": [
+    "credit-analysis",
+    "machine-learning",
+    "ai",
+    "data-science",
+    "web-presentation",
+    "ux-ui",
+    "fintech"
+  ],
+  "author": "CreditAI Analytics Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/creditai-analytics.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/creditai-analytics/issues"
+  },
+  "homepage": "https://yourusername.github.io/creditai-analytics",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
